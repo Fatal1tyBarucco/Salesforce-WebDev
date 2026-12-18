@@ -2,6 +2,13 @@
 
 <!-- gerado por IA em 2026-11-19T17:40:05+00:00 — revisar antes de publicar -->
 
+## [0.7.4](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/compare/v0.7.3...v0.7.4) (2026-12-18)
+
+
+### Documentation
+
+* **sync:** reconcile documentation — 2026-12-18 02:09 UTC [skip ci] ([a5a8140](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/a5a814066f8cea87e8a5f59f2877cfe5736b3802))
+
 ## [0.7.3](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/compare/v0.7.2...v0.7.3) (2026-12-18)
 
 
