@@ -932,7 +932,7 @@
     "AGENTS.md": "a3671e99619ab34b13803c37890ca10c2b335c84",
     "CACHE_DIAGNOSTIC_REPORT.md": "829aa4bc1b3b46303a870df59eee469e4e45d858",
     "CACHE_GAP_ANALYSIS.md": "129c90e6d873870cd8d665c9894e7816fa825169",
-    "CHANGELOG.md": "313c1b75f23d1d2118a5a35b779c768e47279dcb",
+    "CHANGELOG.md": "873bf97495c0bbbda191816915012346409ffeaf",
     "CLAUDE.md": "63d6251973c3781fb0ed33b07dd11d97404a79da",
     "CONTRIBUTING.md": "a2ec65eb1c8c607ffb790949cb2e4b78b83c1af5",
     "DESIGN.md": "03bd12a19edef7bff73ef9bf82ad8c9c1341e92b",
@@ -1159,7 +1159,7 @@
     "prompts/enrichment/v1.yaml": "127128ce9d3ed709d898840d218fb13232b3aff2",
     "prompts/reconciliation/v1.yaml": "6408dfc9f0723b083d67cf7a7cc4ff4c00c0f408",
     "prompts/reporting/v1.yaml": "ca6904f32b2a72ea1fa716830aa6be669b433cc8",
-    "pyproject.toml": "14e0bc101f1da4bb91c8d60f6625bc24389c983d",
+    "pyproject.toml": "edbaa511bb9a6d36632c023a51413ee468768e2d",
     "releases/ARCHIVE.md": "729b5468fd71d96c41e2c7f784a2822098bc8065",
     "releases/spring_26/.meta.json": "8ee6e46c7b719af7547affd332be41b8358bdc82",
     "releases/spring_26/.summary_cache.json": "9449a5920f7ca1fce7821881bee6fcbfc6ab7dcd",
@@ -1690,9 +1690,9 @@
     "tests/test_translator.py": "51459901eed977d55c4f214001235e318dd9fb31",
     "tests/test_workflow.py": "8248e4a70f921f4327ad006c40499917c74775b7",
     "update": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
-    "uv.lock": "7c8f641644baad51edb055771fa328e79b2c9cbc"
+    "uv.lock": "168674288520e7ba7b6d035d63dbd0515b214dff"
   },
-  "generated_at": "2026-12-18T02:10:37.523798+00:00",
+  "generated_at": "2026-12-18T02:19:44.178693+00:00",
   "removals": [],
-  "repository_sha": "1b67c9a9982b83c01a9a5af5b26a15198e103668"
+  "repository_sha": "c75de6b5177080f6585ed45d54e0da5fcf718835"
 }
