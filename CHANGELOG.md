@@ -2,6 +2,18 @@
 
 <!-- gerado por IA em 2026-11-19T17:40:05+00:00 — revisar antes de publicar -->
 
+## [0.7.3](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/compare/v0.7.2...v0.7.3) (2026-12-18)
+
+
+### Documentation
+
+* **sync:** reconcile documentation — 2026-11-25 08:41 UTC [skip ci] ([78ef37c](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/78ef37c6b66fd5ba2874e8827d6e6e29ff3baa8b))
+* **sync:** reconcile documentation — 2026-12-01 02:14 UTC [skip ci] ([be460d4](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/be460d4e6ea87db14b3abbb2014962df87142e9c))
+* **sync:** reconcile documentation — 2026-12-08 02:05 UTC [skip ci] ([603bb2f](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/603bb2fe315fe14e21883556b13fd34f33989412))
+* **sync:** reconcile documentation — 2026-12-15 13:59 UTC [skip ci] ([582e1f4](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/582e1f4f0d59d6092298d0774b35c99b083a235f))
+* **sync:** reconcile documentation — 2026-12-18 02:06 UTC [skip ci] ([2404874](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/24048744d76d54b67de7ff5e3ee57636c110268e))
+* **sync:** reconcile documentation — 2026-12-18 02:07 UTC [skip ci] ([26b6ddf](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/commit/26b6ddfaaf2d57782b56ed526c7f1d3bacd70a29))
+
 ## [0.7.2](https://github.com/Fatal1tyBarucco/Salesforce-WebDev/compare/v0.7.1...v0.7.2) (2026-11-24)
 
 
