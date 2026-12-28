@@ -14,7 +14,7 @@ dependencies = [
     "pydantic>=2.13.4,<3",
     "prometheus-client>=0.26.0,<1",
     "structlog>=24.0.0,<27",
-    "mcp==2.3.0",
+    "mcp==2.4.1",
     "requests>=2.31.0,<3",
 ]
 
